@@ -1,0 +1,44 @@
+.admin-nav-wrap {
+  width: 240px;
+  height: 100vh;
+  background: #1f2937;
+  /* display: flex;
+  flex-direction: column; */
+  /* padding: 150px 0; */
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+.link-wrap {
+  display: flex;
+  flex-direction: column;
+  margin-top: 150px;
+}
+
+.admin-nav-wrap a {
+  color: white;
+  text-decoration: none;
+  padding: 25px 25px;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.admin-nav-wrap a:hover {
+  background: #374151;
+  padding-left: 35px;
+}
+h6 {
+  text-align: left;
+  color: yellowgreen;
+  
+}
+.adminin {
+  border-radius: 100%;
+  width: 100px;
+  background-color:green;
+}
+
+/* .admin-nav-wrap a.active {
+  background: #2563eb;
+} */

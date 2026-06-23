@@ -1,0 +1,16 @@
+#foot-wrap{
+    height: 15vh;
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    background-color: rgb(41, 27, 53);
+    color: white;
+    
+}
+.foot-nav{
+
+padding: 5px 10px;
+}

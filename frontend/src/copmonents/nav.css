@@ -1,0 +1,30 @@
+#content{
+    background-color:  rgb(41, 27, 53);
+    color: white;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:5px 30px ;
+
+}
+.nav-item{
+    padding:0px 10px;
+    text-decoration: none;
+    color: white;
+    
+}
+.cart-count{
+    border:1px solid ;
+    
+    padding: 1px;
+    border-radius: 100%;
+    background-color:red;
+    margin-left: 3px;
+   
+    font-size: small;
+    text-decoration: none;
+    
+
+    
+}
